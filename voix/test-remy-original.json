@@ -1,0 +1,350 @@
+[
+ {
+  "type": "WordBoundary",
+  "start": 0.096291,
+  "dur": 0.19675,
+  "text": "Dans"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 0.304625,
+  "dur": 0.11575,
+  "text": "ma"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 0.431958,
+  "dur": 0.300916,
+  "text": "ville"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 1.010666,
+  "dur": 0.057875,
+  "text": "un"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 1.080083,
+  "dur": 0.358791,
+  "text": "garçon"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 1.450458,
+  "dur": 0.254625,
+  "text": "attend"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 1.716666,
+  "dur": 0.057875,
+  "text": "un"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 1.786125,
+  "dur": 0.416666,
+  "text": "mort"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 2.997666,
+  "dur": 0.289333,
+  "text": "Chaque"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 3.298625,
+  "dur": 0.370375,
+  "text": "soir"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 3.923625,
+  "dur": 0.2315,
+  "text": "Nino"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 4.166666,
+  "dur": 0.208333,
+  "text": "allume"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 4.386583,
+  "dur": 0.069458,
+  "text": "une"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 4.467583,
+  "dur": 0.497666,
+  "text": "lanterne"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 5.219916,
+  "dur": 0.150458,
+  "text": "pour"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 5.381958,
+  "dur": 0.138875,
+  "text": "son"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 5.532416,
+  "dur": 0.335666,
+  "text": "père"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 6.099541,
+  "dur": 0.300916,
+  "text": "parti"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 6.412041,
+  "dur": 0.069458,
+  "text": "en"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 6.493041,
+  "dur": 0.219916,
+  "text": "mer"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 6.724541,
+  "dur": 0.057875,
+  "text": "il"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 6.794,
+  "dur": 0.069458,
+  "text": "y"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 6.875,
+  "dur": 0.0462909,
+  "text": "a"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 6.932875,
+  "dur": 0.243041,
+  "text": "trois"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 7.1875,
+  "dur": 0.208333,
+  "text": "ans"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 8.194458,
+  "dur": 0.219916,
+  "text": "Toute"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 8.425916,
+  "dur": 0.092583,
+  "text": "la"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 8.530083,
+  "dur": 0.11575,
+  "text": "rue"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 8.657416,
+  "dur": 0.11575,
+  "text": "lui"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 8.784708,
+  "dur": 0.416666,
+  "text": "répète"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 9.456,
+  "dur": 0.370375,
+  "text": "arrête"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 10.081,
+  "dur": 0.057875,
+  "text": "il"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 10.150458,
+  "dur": 0.069458,
+  "text": "ne"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 10.2315,
+  "dur": 0.42825,
+  "text": "reviendra"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 10.671291,
+  "dur": 0.243041,
+  "text": "pas."
+ },
+ {
+  "type": "WordBoundary",
+  "start": 11.712958,
+  "dur": 0.185166,
+  "text": "Mais"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 11.909708,
+  "dur": 0.254625,
+  "text": "Nino"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 12.175916,
+  "dur": 0.254625,
+  "text": "l'allume"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 12.442125,
+  "dur": 0.150458,
+  "text": "quand"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 12.604166,
+  "dur": 0.381958,
+  "text": "même"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 13.784708,
+  "dur": 0.11575,
+  "text": "Au"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 13.912041,
+  "dur": 0.3935,
+  "text": "matin"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 14.479166,
+  "dur": 0.069458,
+  "text": "on"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 14.560166,
+  "dur": 0.277791,
+  "text": "frappe"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 14.849541,
+  "dur": 0.034708,
+  "text": "à"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 14.895833,
+  "dur": 0.081,
+  "text": "la"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 14.988416,
+  "dur": 0.462958,
+  "text": "porte"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 16.25,
+  "dur": 0.138875,
+  "text": "Un"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 16.400458,
+  "dur": 0.185166,
+  "text": "homme"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 16.597208,
+  "dur": 0.416666,
+  "text": "trempé"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 17.291666,
+  "dur": 0.11575,
+  "text": "la"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 17.419,
+  "dur": 0.2315,
+  "text": "barbe"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 17.662041,
+  "dur": 0.439833,
+  "text": "blanchie"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 18.333333,
+  "dur": 0.3935,
+  "text": "sourit"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 19.525458,
+  "dur": 0.173625,
+  "text": "Tu"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 19.710666,
+  "dur": 0.162041,
+  "text": "avais"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 19.88425,
+  "dur": 0.289333,
+  "text": "laissé"
+ },
+ {
+  "type": "WordBoundary",
+  "start": 20.185166,
+  "dur": 0.416666,
+  "text": "allumé"
+ }
+]
