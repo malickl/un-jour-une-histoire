@@ -2,7 +2,7 @@ name: Test voix naturelles
 on:
   push:
     branches: [test-voix]
-    paths: ["test_voix/*.py", ".github/workflows/test-voix.yml"]
+    paths: ["test_voix/pose.py"]
 permissions:
   contents: write
 jobs:
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        id: [qwen_a, qwen_b, kyutai]
+        id: [pose_a1, pose_a2, pose_b1, pose_b2, pose_c1, pose_c2]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,11 +24,11 @@ jobs:
           if [ "${{ matrix.id }}" = kyutai ]; then pip install -q moshi==0.2.13; else pip install -q qwen-tts==0.1.1; fi
       - name: Generer
         run: |
-          if [ "${{ matrix.id }}" = kyutai ]; then python test_voix/kyutai.py; else python test_voix/qwen.py ${{ matrix.id }}; fi
+          if [ "${{ matrix.id }}" = kyutai ]; then python test_voix/kyutai.py; else python test_voix/pose.py ${{ matrix.id }}; fi
       - name: Enregistrer
         run: |
           for f in test_voix/*.wav; do ffmpeg -v error -y -i "$f" -b:a 160k "${f%.wav}.mp3"; done
           git config user.name "github-actions"; git config user.email "actions@github.com"
           git add test_voix/*.mp3 test_voix/*.json 2>/dev/null || git add test_voix/*.mp3
           git commit -m "Test voix ${{ matrix.id }}"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push && break; sleep 5; done
