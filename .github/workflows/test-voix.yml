@@ -1,0 +1,34 @@
+name: Test voix naturelles
+on:
+  push:
+    branches: [test-voix]
+    paths: ["test_voix/*.py", ".github/workflows/test-voix.yml"]
+permissions:
+  contents: write
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        id: [qwen_a, qwen_b, kyutai]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Installer
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libportaudio2
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          if [ "${{ matrix.id }}" = kyutai ]; then pip install -q moshi==0.2.13; else pip install -q qwen-tts==0.1.1; fi
+      - name: Generer
+        run: |
+          if [ "${{ matrix.id }}" = kyutai ]; then python test_voix/kyutai.py; else python test_voix/qwen.py ${{ matrix.id }}; fi
+      - name: Enregistrer
+        run: |
+          for f in test_voix/*.wav; do ffmpeg -v error -y -i "$f" -b:a 160k "${f%.wav}.mp3"; done
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add test_voix/*.mp3 test_voix/*.json 2>/dev/null || git add test_voix/*.mp3
+          git commit -m "Test voix ${{ matrix.id }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
